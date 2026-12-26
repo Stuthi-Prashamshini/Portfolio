@@ -1,0 +1,31 @@
+<svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#eff4db"/><stop offset="1" stop-color="#b5d7ca"/></linearGradient>
+  <linearGradient id="sun" x1=".25" y1=".25" x2=".5" y2="1"><stop stop-color="#ffef8d"/><stop offset="1" stop-color="#ffa534"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#053f2c" flood-opacity=".2"/></filter>
+  <g id="person">
+    <circle r="44" fill="currentColor" stroke="#fffcf2" stroke-width="6"/>
+    <path d="M-30 25Q-29 6 0 6T30 25Q0 53-30 25Z" fill="#fff4dd"/>
+    <circle r="15" cy="-12" fill="#fff4dd"/>
+  </g>
+  <path id="star" d="M0-18Q1-2 14 0Q1 2 0 18Q-1 2-14 0Q-1-2 0-18" fill="#386454"/>
+</defs>
+<rect width="560" height="400" fill="url(#bg)"/>
+<circle cx="280" cy="200" r="155" fill="#fffdf6" opacity=".29"/>
+<g fill="none" stroke="#508374" stroke-linecap="round" stroke-width="2" stroke-dasharray="6 8">
+  <path d="M110 151C161 30 402 10 449 150S324 366 211 319S98 180 189 189s239 75 262-88"/>
+</g>
+<g filter="url(#shadow)">
+  <use href="#person" color="#548470" x="116" y="146"/>
+  <use href="#person" color="#c76965" x="433" y="119"/>
+  <use href="#person" color="#886a9e" x="394" y="306"/>
+</g>
+<g transform="translate(267 195) rotate(-12)" stroke="#704433" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+  <path d="M-30 55C-30 22-69 14-69-27a69 69 0 1 1 138 0C69 14 30 22 30 55Z" fill="url(#sun)"/>
+  <path d="M-48-36q5-26 32-37" fill="none" stroke="#fffdf2" stroke-width="10"/>
+  <path d="M-9 55q-2-53-15-67c-22-24-23 25 19 6q5-3 10 0c42 19 41-30 19-6Q11 2 9 55" fill="none" stroke-width="3"/>
+  <path d="M-17 79q17 36 34 0" fill="#283f3c"/><rect x="-29" y="54" width="58" height="29" rx="11" fill="#689482"/><path d="M-28 70h57"/>
+  <path d="m0-115 1-20m68 36 13-18M-72-93l-12-16M90-52l18-5m-200 20-18-2" fill="none"/>
+</g>
+<use href="#star" x="110" y="263"/><use href="#star" transform="translate(143 291) scale(.5)"/><use href="#star" x="479" y="231"/>
+</svg>
