@@ -1,0 +1,29 @@
+STUTHI PRASHAMSHINI
+Beyond the Code
+
+OPEN YOUR PORTFOLIO
+1. Extract the entire ZIP into a new folder.
+2. Double-click index.html to open it in a browser.
+3. Scroll down to see the pencil draw the page. At the top, click the SP logo
+   to replay the drawing. If your device requests reduced motion, the page
+   shows the finished design immediately.
+
+EDIT YOUR PORTFOLIO
+Open the extracted folder in VS Code or your preferred code editor.
+Save your changes, then refresh the browser.
+
+  index.html                         Text, projects, buttons and links
+  style.css                          Colours, spacing and page layout
+  script.js                          Pencil animation and interactions
+  assets/stuthi.webp                 About photo
+  assets/                            Artwork, icons, fonts and font licences
+  Stuthi-Prashamshini-Resume.pdf      PDF opened by the View Resume button
+
+To replace the resume, save the new PDF in this folder with the same name.
+If you change a filename, update its reference in the website as well.
+
+SHARING
+No build or installation is required. Keep all the files and the assets
+folder together. External links need an internet connection. Before putting
+this portfolio online, check that you want the portrait, contact details
+and resume to be publicly accessible.
